@@ -42,7 +42,7 @@ APPROX 2025 \[ [PDF](https://arxiv.org/pdf/2507.17999) | [arXiv](https://arxiv.o
 
 [C1] **Relative Fractional Independence Number** <br>
 S. Alipour, A. Gohari, and M. Taziki<br>
-IEEE ITW 2024 [DOI](https://doi.org/10.1109/ITW61385.2024.10806959)
+IEEE ITW 2024 \[ [DOI](https://doi.org/10.1109/ITW61385.2024.10806959) \]
 
 ## Manuscripts Under Review
 
