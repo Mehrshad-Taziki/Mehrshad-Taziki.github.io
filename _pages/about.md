@@ -24,7 +24,8 @@ You can explore my publications below. I'd be happy to discuss any of these resu
 
 *All authors are listed in alphabetical order.*
 
-[C4] **A Linear-Time Approximation Scheme for the Densest Subgraph Problem** \[ [PDF](https://arxiv.org/pdf/2608.11094) | [arXiv](https://arxiv.org/abs/2608.11094) \]<br>
+[C4] **A Linear-Time Approximation Scheme for the Densest Subgraph Problem** 
+\[ [PDF](https://arxiv.org/pdf/2608.11094) | [arXiv](https://arxiv.org/abs/2608.11094) \]<br>
 E. Grigorescu and M. Taziki<br>
 SOSA 2027 (to appear)
 
@@ -32,25 +33,29 @@ SOSA 2027 (to appear)
 M. Taziki and A. Vakilian<br>
 AAAI 2027 (to appear)
 
-[J1] **On the Ratio of Shannon Numbers of Graphs** \[ [PDF](https://arxiv.org/pdf/2307.06155) | [arXiv](https://arxiv.org/abs/2307.06155) \]<br>
+[J1] **On the Ratio of Shannon Numbers of Graphs** 
+\[ [PDF](https://arxiv.org/pdf/2307.06155) | [arXiv](https://arxiv.org/abs/2307.06155) \]<br>
 S. Alipour, A. Gohari, and M. Taziki<br>
 Discrete Mathematics, 2026
 
-[C2] **Dual Charging for Half-Integral TSP** \[ [PDF](https://arxiv.org/pdf/2507.17999) | [arXiv](https://arxiv.org/abs/2507.17999) \]<br>
+[C2] **Dual Charging for Half-Integral TSP** 
+\[ [PDF](https://arxiv.org/pdf/2507.17999) | [arXiv](https://arxiv.org/abs/2507.17999) \]<br>
 N. Klein and M. Taziki<br>
 APPROX 2025
 
-[C1] **Relative Fractional Independence Number** \[ [DOI](https://doi.org/10.1109/ITW61385.2024.10806959) \]<br>
+[C1] **Relative Fractional Independence Number** 
 S. Alipour, A. Gohari, and M. Taziki<br>
 IEEE ITW 2024
 
 ## Manuscripts Under Review
 
-* **Improved Approximation for Weighted k-Set Packing via a Two-Phase Approach** \[ [PDF](https://arxiv.org/pdf/2611.20724) | [arXiv](https://arxiv.org/abs/2611.20724) \]<br>
+* **Improved Approximation for Weighted k-Set Packing via a Two-Phase Approach** 
+\[ [PDF](https://arxiv.org/pdf/2611.20724) | [arXiv](https://arxiv.org/abs/2611.20724) \]<br>
 M. Taziki and R. Zenklusen<br>
 Under review
 
-* **Approximation Algorithms for Multi-Criteria Network Design Problems** \[ [PDF](https://arxiv.org/pdf/2611.04742) | [arXiv](https://arxiv.org/abs/2611.04742) \]<br>
+* **Approximation Algorithms for Multi-Criteria Network Design Problems** 
+\[ [PDF](https://arxiv.org/pdf/2611.04742) | [arXiv](https://arxiv.org/abs/2611.04742) \]<br>
 M. Taziki and A. Vakilian<br>
 Under review
 
