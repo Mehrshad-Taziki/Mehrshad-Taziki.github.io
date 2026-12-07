@@ -18,6 +18,8 @@ I'm very interested in Theoretical Computer Science, particularly the following 
 
 Outside of my academic pursuits, I enjoy hiking and experimenting with various coffee creations.
 
+You can explore my publications below. I'd be happy to discuss any of these results, feel free to contact me at [mtaziki@ethz.ch](mailto:mtaziki@ethz.ch) if you are interested.
+
 # Publications
 
 *All authors are listed in alphabetical order.*
