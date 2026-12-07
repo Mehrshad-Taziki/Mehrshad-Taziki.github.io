@@ -8,16 +8,15 @@ redirect_from:
   - /about.html
 ---
 
-Hello and welcome! I'm currently a fourth-year undergraduate student majoring in Computer Science at Sharif University of Technology. I plan to begin my graduate studies in the Fall of 2024.
+Hello and welcome! I'm currently a second-year master's student of Computer Science majoring in Theoretical Computer Science at **ETH Zürich**. I received my bachelor degree in Computer Science at **Sharif University of Technology**. I plan to begin my graduate studies in the Fall of 2027.
 
-I have a strong passion for Theoretical Computer Science, with particular interests in the following areas:
+I very interested in Theoretical Computer Science, particularly the following areas:
 
-* Combinatorial Optimization
-* Approximation Algorithms
 * Algorithmic Graph Theory
-* Theory of Computation
+* Approximation Algorithms
+* Fast Graph Algorithms
 
 Outside of my academic pursuits, I enjoy hiking and experimenting with various coffee creations.
 
-Feel free to explore my experiences, interests, and projects through this platform.
+Feel free to explore my 
 
